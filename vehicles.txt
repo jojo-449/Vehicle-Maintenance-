@@ -1,0 +1,6 @@
+VEHICLE,fdd,toyots,1234,aye,blue,2025-11-21
+RECORD,2025-11-01,oyel,12583.0,tunde
+VEHICLE,fl,cs,12,qa,a,2025-12-13
+RECORD,1233-10-12,oil,1222.0,fo
+VEHICLE,fd, toyota,1234,ayo,blue,null
+RECORD,1234-12-12,oil,12000.0,deni
